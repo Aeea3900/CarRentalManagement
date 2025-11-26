@@ -24,6 +24,12 @@ namespace CarRentalManagement.Data
             Builder.ApplyConfiguration(new MakeSeed());
 
             Builder.ApplyConfiguration(new ModelSeed());
+
+            Builder.ApplyConfiguration(new RoleSeed());
+
+            Builder.ApplyConfiguration(new UserSeed());
+
+            Builder.ApplyConfiguration(new UserRoleSeed());
         }
     }
 }
